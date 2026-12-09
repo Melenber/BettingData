@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T17:35:10.228Z",
+  "generatedAt": "2026-12-09T19:52:39.370Z",
   "fpl": {
-    "updatedAt": "2026-12-08T17:35:10.228Z"
+    "updatedAt": "2026-12-09T19:52:39.370Z"
   },
   "fbref": {
     "status": "stale",
@@ -532,9 +532,9 @@
       "xg": 0.2,
       "yellows": 1,
       "threat": 23,
-      "status": "d",
-      "chance": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -7092,9 +7092,9 @@
       "xg": 0.06,
       "yellows": 1,
       "threat": 25,
-      "status": "d",
-      "chance": 75,
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -7252,9 +7252,9 @@
       "xg": 1.24,
       "yellows": 0,
       "threat": 152,
-      "status": "d",
-      "chance": 50,
-      "news": "Calf injury - 50% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -8260,9 +8260,9 @@
       "xg": 0.86,
       "yellows": 5,
       "threat": 132,
-      "status": "d",
-      "chance": 50,
-      "news": "Unspecified injury - 50% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -8340,9 +8340,9 @@
       "xg": 0.63,
       "yellows": 2,
       "threat": 64,
-      "status": "d",
-      "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
