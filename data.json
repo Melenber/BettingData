@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:52:39.370Z",
+  "generatedAt": "2026-12-10T21:52:31.393Z",
   "fpl": {
-    "updatedAt": "2026-12-09T19:52:39.370Z"
+    "updatedAt": "2026-12-10T21:52:31.393Z"
   },
   "fbref": {
     "status": "stale",
@@ -3862,7 +3862,7 @@
       "threat": 87,
       "status": "d",
       "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Knee injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -4228,9 +4228,9 @@
       "xg": 0,
       "yellows": 0,
       "threat": 8,
-      "status": "d",
-      "chance": 50,
-      "news": "Calf injury - 50% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -4292,9 +4292,9 @@
       "xg": 0.27,
       "yellows": 2,
       "threat": 21,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Illness - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -5668,9 +5668,9 @@
       "xg": 1.24,
       "yellows": 0,
       "threat": 86,
-      "status": "i",
-      "chance": 0,
-      "news": "Thigh injury - Expected back 14 Dec",
+      "status": "d",
+      "chance": 50,
+      "news": "Thigh injury - 50% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -5748,9 +5748,9 @@
       "xg": 0.18,
       "yellows": 3,
       "threat": 61,
-      "status": "d",
-      "chance": 25,
-      "news": "Calf injury - 25% chance of playing",
+      "status": "i",
+      "chance": 0,
+      "news": "Calf injury - Unknown return date",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -7076,9 +7076,9 @@
       "xg": 0.75,
       "yellows": 3,
       "threat": 122,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Knee injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -8788,9 +8788,9 @@
       "xg": 0.02,
       "yellows": 1,
       "threat": 9,
-      "status": "d",
-      "chance": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "chance": 0,
+      "news": "Hamstring injury - Unknown return date",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10052,9 +10052,9 @@
       "xg": 0.66,
       "yellows": 0,
       "threat": 139,
-      "status": "i",
-      "chance": 0,
-      "news": "Ankle injury - Unknown return date",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10612,9 +10612,9 @@
       "xg": 0.59,
       "yellows": 2,
       "threat": 103,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Unspecified injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
