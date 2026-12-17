@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:38:56.534Z",
+  "generatedAt": "2026-12-17T12:16:41.830Z",
   "fpl": {
-    "updatedAt": "2026-12-16T16:38:56.534Z"
+    "updatedAt": "2026-12-17T12:16:41.830Z"
   },
   "fbref": {
     "status": "stale",
@@ -3908,9 +3908,9 @@
       "xg": 0.07,
       "yellows": 1,
       "threat": 10,
-      "status": "d",
-      "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -4918,7 +4918,7 @@
       "threat": 9,
       "status": "i",
       "chance": 0,
-      "news": "Hip injury - Unknown return date",
+      "news": "Hip injury - Expected back 26 Dec",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10724,9 +10724,9 @@
       "xg": 0.42,
       "yellows": 1,
       "threat": 30,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Unspecified injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10740,9 +10740,9 @@
       "xg": 0.54,
       "yellows": 0,
       "threat": 45,
-      "status": "d",
-      "chance": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "chance": 0,
+      "news": "Hamstring injury - Expected back 16 Jan",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10805,8 +10805,8 @@
       "yellows": 0,
       "threat": 167,
       "status": "d",
-      "chance": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "chance": 50,
+      "news": "Hamstring injury - 50% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
