@@ -45,21 +45,31 @@ def write_horses(st):
                         sum(1 for x in n if x <= 0.6), round(statistics.median(n), 3) if n else "", s["last"]])
 
 def runners():
-    r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": "today", "region_codes": ["gb", "ire"]},
+    rows = []
+    for day in ("today", "tomorrow"):
+        rows += fetch_day(day)
+    with open("runners.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["Course", "Off", "Race", "Horse", "Jockey", "Trainer"])
+        w.writerows(rows)
+
+def fetch_day(day):
+    r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": day},
                      auth=(os.environ["RACING_API_USER"], os.environ["RACING_API_PASS"]), timeout=30)
     r.raise_for_status()
     data = r.json()
     cards = data.get("racecards", data) if isinstance(data, dict) else data
     print("racecards:", len(cards), "keys:", list(cards[0].keys())[:12] if cards else None)
     print("regions:", sorted({str(c.get('region')) for c in cards}))
-    with open("runners.csv", "w", newline="") as fh:
-        w = csv.writer(fh)
-        w.writerow(["Course", "Off", "Race", "Horse", "Jockey", "Trainer"])
-        for c in cards:
-            if c.get("region") is not None and str(c.get("region")).upper() not in ("GB", "IRE"): continue   # UK and Ireland only
-            for ru in c.get("runners", []):
-                w.writerow([c.get("course"), c.get("off_time"), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
+    out = []
+    for c in cards:
+        if c.get("region") is not None and str(c.get("region")).upper() not in ("GB", "IRE"): continue
+        for ru in c.get("runners", []):
+            out.append([c.get("course"), c.get("off_time"), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
+    print(day, "UK/IRE runners:", len(out))
+    return out
 
 if __name__ == "__main__":
-    write_horses(horses())
-    runners()
+    mode = sys.argv[1] if len(sys.argv) > 1 else "both"
+    if mode in ("horses", "both"): write_horses(horses())
+    if mode in ("runners", "both"): runners()
