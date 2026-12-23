@@ -52,6 +52,7 @@ def runners():
         w = csv.writer(fh)
         w.writerow(["Course", "Off", "Race", "Horse", "Jockey", "Trainer"])
         for c in cards:
+            if str(c.get("region", "")).upper() not in ("GB", "IRE"): continue   # UK and Ireland only
             for ru in c.get("runners", []):
                 w.writerow([c.get("course"), c.get("off_time"), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
 
