@@ -14,15 +14,15 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests
-      - run: python racing/racing_data.py
+      - run: python racing/racing_data.py runners
         working-directory: .
         env:
           RACING_API_USER: ${{ secrets.RACING_API_USER }}
           RACING_API_PASS: ${{ secrets.RACING_API_PASS }}
       - run: |
-          mv horses.csv runners.csv racing/
+          mv runners.csv racing/
           git config user.name "racing-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add racing/horses.csv racing/runners.csv
+          git add racing/runners.csv
           git commit -m "Update racing data" || echo "no changes"
           git push
