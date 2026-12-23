@@ -43,7 +43,7 @@ def write_horses(st):
                         sum(1 for x in n if x <= 0.6), round(statistics.median(n), 3) if n else "", s["last"]])
 
 def runners():
-    r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": "today"},
+    r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": "today", "region_codes": ["gb", "ire"]},
                      auth=(os.environ["RACING_API_USER"], os.environ["RACING_API_PASS"]), timeout=30)
     r.raise_for_status()
     data = r.json()
