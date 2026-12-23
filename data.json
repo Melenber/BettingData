@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:22:43.148Z",
+  "generatedAt": "2026-12-23T13:00:48.951Z",
   "fpl": {
-    "updatedAt": "2026-12-22T13:22:43.148Z"
+    "updatedAt": "2026-12-23T13:00:48.951Z"
   },
   "fbref": {
     "status": "stale",
@@ -5380,9 +5380,9 @@
       "xg": 0.33,
       "yellows": 2,
       "threat": 39,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "i",
+      "chance": 0,
+      "news": "Concussion - Expected back 29 Dec",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -5412,9 +5412,9 @@
       "xg": 0.02,
       "yellows": 2,
       "threat": 12,
-      "status": "i",
-      "chance": 0,
-      "news": "Calf injury - Expected back 26 Dec",
+      "status": "d",
+      "chance": 50,
+      "news": "Calf injury - 50% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -9798,7 +9798,7 @@
       "threat": 4,
       "status": "i",
       "chance": 0,
-      "news": "Calf injury - Unknown return date",
+      "news": "Calf injury - Expected back 6 Jan",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10404,9 +10404,9 @@
       "xg": 1.19,
       "yellows": 1,
       "threat": 161,
-      "status": "i",
-      "chance": 0,
-      "news": "Fatigue - Expected back 26 Dec",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -12972,9 +12972,17 @@
     },
     {
       "gw": 24,
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "Arsenal",
-      "away": "Liverpool",
+      "kickoff": "2027-02-05T20:00:00Z",
+      "home": "Leeds",
+      "away": "Bournemouth",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 24,
+      "kickoff": "2027-02-06T12:30:00Z",
+      "home": "Ipswich Town",
+      "away": "Spurs",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -12997,46 +13005,6 @@
     {
       "gw": 24,
       "kickoff": "2027-02-06T15:00:00Z",
-      "home": "Everton",
-      "away": "Newcastle",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 24,
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "Fulham",
-      "away": "Man City",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 24,
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "Ipswich Town",
-      "away": "Spurs",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 24,
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "Leeds",
-      "away": "Bournemouth",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 24,
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "Man Utd",
-      "away": "Chelsea",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 24,
-      "kickoff": "2027-02-06T15:00:00Z",
       "home": "Nott'm Forest",
       "away": "Brentford",
       "homeGoals": null,
@@ -13051,8 +13019,40 @@
       "awayGoals": null
     },
     {
+      "gw": 24,
+      "kickoff": "2027-02-06T17:30:00Z",
+      "home": "Man Utd",
+      "away": "Chelsea",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 24,
+      "kickoff": "2027-02-07T14:00:00Z",
+      "home": "Everton",
+      "away": "Newcastle",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 24,
+      "kickoff": "2027-02-07T14:00:00Z",
+      "home": "Fulham",
+      "away": "Man City",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 24,
+      "kickoff": "2027-02-07T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Liverpool",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T19:30:00Z",
       "home": "Aston Villa",
       "away": "Bournemouth",
       "homeGoals": null,
@@ -13060,15 +13060,7 @@
     },
     {
       "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "Coventry City",
-      "away": "Liverpool",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T19:30:00Z",
       "home": "Crystal Palace",
       "away": "Brentford",
       "homeGoals": null,
@@ -13076,23 +13068,7 @@
     },
     {
       "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "Everton",
-      "away": "Leeds",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "Fulham",
-      "away": "Nott'm Forest",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T19:30:00Z",
       "home": "Hull City",
       "away": "Sunderland",
       "homeGoals": null,
@@ -13100,15 +13076,7 @@
     },
     {
       "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "Ipswich Town",
-      "away": "Arsenal",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T20:15:00Z",
       "home": "Man Utd",
       "away": "Brighton",
       "homeGoals": null,
@@ -13116,7 +13084,31 @@
     },
     {
       "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "Coventry City",
+      "away": "Liverpool",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 25,
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "Everton",
+      "away": "Leeds",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 25,
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "Fulham",
+      "away": "Nott'm Forest",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 25,
+      "kickoff": "2027-02-10T19:30:00Z",
       "home": "Newcastle",
       "away": "Chelsea",
       "homeGoals": null,
@@ -13124,15 +13116,23 @@
     },
     {
       "gw": 25,
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-10T20:15:00Z",
       "home": "Spurs",
       "away": "Man City",
       "homeGoals": null,
       "awayGoals": null
     },
     {
+      "gw": 25,
+      "kickoff": "2027-02-11T20:00:00Z",
+      "home": "Ipswich Town",
+      "away": "Arsenal",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "gw": 26,
-      "kickoff": "2027-02-20T15:00:00Z",
+      "kickoff": "2027-02-20T12:30:00Z",
       "home": "Arsenal",
       "away": "Fulham",
       "homeGoals": null,
@@ -13157,14 +13157,6 @@
     {
       "gw": 26,
       "kickoff": "2027-02-20T15:00:00Z",
-      "home": "Brighton",
-      "away": "Spurs",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 26,
-      "kickoff": "2027-02-20T15:00:00Z",
       "home": "Chelsea",
       "away": "Ipswich Town",
       "homeGoals": null,
@@ -13181,14 +13173,14 @@
     {
       "gw": 26,
       "kickoff": "2027-02-20T15:00:00Z",
-      "home": "Liverpool",
-      "away": "Hull City",
+      "home": "Sunderland",
+      "away": "Everton",
       "homeGoals": null,
       "awayGoals": null
     },
     {
       "gw": 26,
-      "kickoff": "2027-02-20T15:00:00Z",
+      "kickoff": "2027-02-20T17:30:00Z",
       "home": "Man City",
       "away": "Newcastle",
       "homeGoals": null,
@@ -13196,7 +13188,15 @@
     },
     {
       "gw": 26,
-      "kickoff": "2027-02-20T15:00:00Z",
+      "kickoff": "2027-02-21T14:00:00Z",
+      "home": "Liverpool",
+      "away": "Hull City",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 26,
+      "kickoff": "2027-02-21T16:30:00Z",
       "home": "Nott'm Forest",
       "away": "Man Utd",
       "homeGoals": null,
@@ -13204,17 +13204,25 @@
     },
     {
       "gw": 26,
-      "kickoff": "2027-02-20T15:00:00Z",
-      "home": "Sunderland",
-      "away": "Everton",
+      "kickoff": "2027-02-22T20:00:00Z",
+      "home": "Brighton",
+      "away": "Spurs",
       "homeGoals": null,
       "awayGoals": null
     },
     {
       "gw": 27,
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "Aston Villa",
-      "away": "Chelsea",
+      "kickoff": "2027-02-26T20:00:00Z",
+      "home": "Fulham",
+      "away": "Leeds",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 27,
+      "kickoff": "2027-02-27T12:30:00Z",
+      "home": "Hull City",
+      "away": "Man City",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -13245,32 +13253,8 @@
     {
       "gw": 27,
       "kickoff": "2027-02-27T15:00:00Z",
-      "home": "Fulham",
-      "away": "Leeds",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 27,
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "Hull City",
-      "away": "Man City",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 27,
-      "kickoff": "2027-02-27T15:00:00Z",
       "home": "Ipswich Town",
       "away": "Brighton",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "gw": 27,
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "Man Utd",
-      "away": "Arsenal",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -13284,9 +13268,25 @@
     },
     {
       "gw": 27,
-      "kickoff": "2027-02-27T15:00:00Z",
+      "kickoff": "2027-02-27T17:30:00Z",
       "home": "Spurs",
       "away": "Liverpool",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 27,
+      "kickoff": "2027-02-28T14:00:00Z",
+      "home": "Aston Villa",
+      "away": "Chelsea",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "gw": 27,
+      "kickoff": "2027-02-28T16:30:00Z",
+      "home": "Man Utd",
+      "away": "Arsenal",
       "homeGoals": null,
       "awayGoals": null
     },
