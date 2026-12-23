@@ -1,0 +1,60 @@
+"""Builds horses.csv (per-horse in-play stats from Betfair BSP files) and runners.csv (today's racecards).
+Env: RACING_API_USER, RACING_API_PASS. Run daily by GitHub Actions. Python 3.10+, needs requests."""
+import csv, io, os, sys, datetime as dt, statistics, collections
+import requests
+DAYS = 120
+MARKETS = ["ukwin", "irewin"]   # irewin file name is UNVERIFIED; failures are skipped
+BASE = "https://promo.betfair.com/betfairsp/prices/dwbfprices{m}{d}.csv"
+
+def norm(n):
+    return "".join(c for c in n.upper().split("(")[0] if c.isalnum() or c == " ").strip()
+
+def f(x):
+    try: return float(x)
+    except: return None
+
+def horses():
+    st = collections.defaultdict(lambda: dict(runs=0, wins=0, bsp=[], nw=[], last=""))
+    today = dt.date.today()
+    for i in range(1, DAYS + 1):
+        d = (today - dt.timedelta(days=i)).strftime("%d%m%Y")
+        for m in MARKETS:
+            r = requests.get(BASE.format(m=m, d=d), timeout=30)
+            if r.status_code != 200: continue
+            for row in csv.DictReader(io.StringIO(r.text)):
+                row = {k.strip().lower(): v for k, v in row.items()}
+                bsp = f(row.get("bsp")); win = row.get("win_lose") == "1"
+                if not bsp: continue
+                s = st[norm(row["selection_name"])]
+                s["runs"] += 1; s["wins"] += win; s["bsp"].append(bsp)
+                s["last"] = max(s["last"], row["event_dt"][6:10] + row["event_dt"][3:5] + row["event_dt"][:2])
+                lo, hi, vol = f(row.get("ipmin")), f(row.get("ipmax")), f(row.get("iptradedvol")) or 0
+                if not win and lo and hi and 1.01 < lo < hi < 1001 and vol > 0:
+                    s["nw"].append(lo / bsp)   # how far price shortened in-play (non-winners only)
+    return st
+
+def write_horses(st):
+    with open("horses.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["Horse", "Runs", "Wins", "AvgBSP", "NonWinInPlayRuns", "ShortenRuns", "MedianRatio", "LastRun"])
+        for h, s in st.items():
+            n = s["nw"]
+            w.writerow([h, s["runs"], s["wins"], round(statistics.mean(s["bsp"]), 2), len(n),
+                        sum(1 for x in n if x <= 0.6), round(statistics.median(n), 3) if n else "", s["last"]])
+
+def runners():
+    r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": "today"},
+                     auth=(os.environ["RACING_API_USER"], os.environ["RACING_API_PASS"]), timeout=30)
+    r.raise_for_status()
+    data = r.json()
+    cards = data.get("racecards", data) if isinstance(data, dict) else data
+    with open("runners.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["Course", "Off", "Race", "Horse", "Jockey", "Trainer"])
+        for c in cards:
+            for ru in c.get("runners", []):
+                w.writerow([c.get("course"), c.get("off_time"), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
+
+if __name__ == "__main__":
+    write_horses(horses())
+    runners()
