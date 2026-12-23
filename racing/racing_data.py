@@ -1,6 +1,7 @@
 """Builds horses.csv (per-horse in-play stats from Betfair BSP files) and runners.csv (today's racecards).
 Env: RACING_API_USER, RACING_API_PASS. Run daily by GitHub Actions. Python 3.10+, needs requests."""
 import csv, io, os, sys, datetime as dt, statistics, collections
+import time
 import requests
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 DAYS = 120
@@ -54,9 +55,13 @@ def runners():
         w.writerows(rows)
 
 def fetch_day(day):
-    r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": day},
-                     auth=(os.environ["RACING_API_USER"], os.environ["RACING_API_PASS"]), timeout=30)
-    r.raise_for_status()
+    for attempt in range(4):
+        time.sleep(2)   # free plan: 1 request per second
+        r = requests.get("https://api.theracingapi.com/v1/racecards/free", params={"day": day},
+                         auth=(os.environ["RACING_API_USER"], os.environ["RACING_API_PASS"]), timeout=30)
+        if r.status_code != 429: break
+    if r.status_code != 200:
+        print(day, "API status", r.status_code); return []
     data = r.json()
     cards = data.get("racecards", data) if isinstance(data, dict) else data
     print("racecards:", len(cards), "keys:", list(cards[0].keys())[:12] if cards else None)
