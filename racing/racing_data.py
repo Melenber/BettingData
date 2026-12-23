@@ -2,6 +2,7 @@
 Env: RACING_API_USER, RACING_API_PASS. Run daily by GitHub Actions. Python 3.10+, needs requests."""
 import csv, io, os, sys, datetime as dt, statistics, collections
 import requests
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 DAYS = 120
 MARKETS = ["ukwin", "irewin"]   # irewin file name is UNVERIFIED; failures are skipped
 BASE = "https://promo.betfair.com/betfairsp/prices/dwbfprices{m}{d}.csv"
@@ -19,7 +20,8 @@ def horses():
     for i in range(1, DAYS + 1):
         d = (today - dt.timedelta(days=i)).strftime("%d%m%Y")
         for m in MARKETS:
-            r = requests.get(BASE.format(m=m, d=d), timeout=30)
+            r = requests.get(BASE.format(m=m, d=d), headers=UA, timeout=30)
+            print(m, d, r.status_code, len(r.text)) if i <= 3 else None
             if r.status_code != 200: continue
             for row in csv.DictReader(io.StringIO(r.text)):
                 row = {k.strip().lower(): v for k, v in row.items()}
@@ -48,11 +50,13 @@ def runners():
     r.raise_for_status()
     data = r.json()
     cards = data.get("racecards", data) if isinstance(data, dict) else data
+    print("racecards:", len(cards), "keys:", list(cards[0].keys())[:12] if cards else None)
+    print("regions:", sorted({str(c.get('region')) for c in cards}))
     with open("runners.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["Course", "Off", "Race", "Horse", "Jockey", "Trainer"])
         for c in cards:
-            if str(c.get("region", "")).upper() not in ("GB", "IRE"): continue   # UK and Ireland only
+            if c.get("region") is not None and str(c.get("region")).upper() not in ("GB", "IRE"): continue   # UK and Ireland only
             for ru in c.get("runners", []):
                 w.writerow([c.get("course"), c.get("off_time"), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
 
