@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:07:57.422Z",
+  "generatedAt": "2026-12-25T12:58:35.190Z",
   "fpl": {
-    "updatedAt": "2026-12-24T13:07:57.422Z"
+    "updatedAt": "2026-12-25T12:58:35.190Z"
   },
   "fbref": {
     "status": "stale",
@@ -4932,9 +4932,9 @@
       "xg": 0.06,
       "yellows": 1,
       "threat": 9,
-      "status": "d",
-      "chance": 75,
-      "news": "Hip injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -5172,9 +5172,9 @@
       "xg": 0.73,
       "yellows": 0,
       "threat": 61,
-      "status": "d",
-      "chance": 75,
-      "news": "Muscular injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -6052,9 +6052,9 @@
       "xg": 1.94,
       "yellows": 2,
       "threat": 174,
-      "status": "d",
-      "chance": 75,
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -6260,9 +6260,9 @@
       "xg": 0.25,
       "yellows": 0,
       "threat": 72,
-      "status": "d",
-      "chance": 75,
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
