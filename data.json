@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:58:35.190Z",
+  "generatedAt": "2026-12-26T12:19:34.913Z",
   "fpl": {
-    "updatedAt": "2026-12-25T12:58:35.190Z"
+    "updatedAt": "2026-12-26T12:19:34.913Z"
   },
   "fbref": {
     "status": "stale",
@@ -788,9 +788,9 @@
       "xg": 2.57,
       "yellows": 4,
       "threat": 283,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Unspecified injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -6676,9 +6676,9 @@
       "xg": 1.4,
       "yellows": 1,
       "threat": 172,
-      "status": "d",
-      "chance": 50,
-      "news": "Thigh injury - 50% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -6996,9 +6996,9 @@
       "xg": 0.02,
       "yellows": 0,
       "threat": 3,
-      "status": "d",
-      "chance": 75,
-      "news": "Groin injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
