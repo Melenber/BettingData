@@ -1,4 +1,4 @@
-# racing_data.py  version 1.3
+# racing_data.py  version 1.4
 """Builds horses.csv (per-horse in-play stats from Betfair BSP files) and runners.csv (today's racecards).
 Env: RACING_API_USER, RACING_API_PASS. Run daily by GitHub Actions. Python 3.10+, needs requests."""
 import csv, io, os, sys, datetime as dt, statistics, collections
@@ -55,6 +55,16 @@ def runners():
         w.writerow(["Course", "Off", "Race", "Horse", "Jockey", "Trainer"])
         w.writerows(rows)
 
+def to24(t):
+    """API gives 12-hour times with no am/pm; UK/IRE racing starts ~11:00, so hours before 10 are afternoon."""
+    try:
+        h, m = str(t).split(":")[:2]
+        h = int(h)
+        if h < 10: h += 12
+        return f"{h:02d}:{m[:2]}"
+    except Exception:
+        return t
+
 def fetch_day(day):
     for attempt in range(4):
         time.sleep(2)   # free plan: 1 request per second
@@ -71,7 +81,7 @@ def fetch_day(day):
     for c in cards:
         if c.get("region") is not None and str(c.get("region")).upper() not in ("GB", "IRE"): continue
         for ru in c.get("runners", []):
-            out.append([c.get("course"), c.get("off_time"), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
+            out.append([c.get("course"), to24(c.get("off_time")), c.get("race_name"), ru.get("horse"), ru.get("jockey"), ru.get("trainer")])
     print(day, "UK/IRE runners:", len(out))
     return out
 
