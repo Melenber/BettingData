@@ -1,4 +1,4 @@
-# racing_data.py  version 1.4
+# racing_data.py  version 1.5
 """Builds horses.csv (per-horse in-play stats from Betfair BSP files) and runners.csv (today's racecards).
 Env: RACING_API_USER, RACING_API_PASS. Run daily by GitHub Actions. Python 3.10+, needs requests."""
 import csv, io, os, sys, datetime as dt, statistics, collections
@@ -48,7 +48,7 @@ def write_horses(st):
 
 def runners():
     rows = []
-    for day in ("today", "tomorrow"):
+    for day in ("today",):
         rows += fetch_day(day)
     with open("runners.csv", "w", newline="") as fh:
         w = csv.writer(fh)
