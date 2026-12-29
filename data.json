@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:25:05.693Z",
+  "generatedAt": "2026-12-29T14:27:22.097Z",
   "fpl": {
-    "updatedAt": "2026-12-28T15:25:05.693Z"
+    "updatedAt": "2026-12-29T14:27:22.097Z"
   },
   "fbref": {
     "status": "stale",
@@ -198,7 +198,7 @@
       "threat": 266,
       "status": "i",
       "chance": 0,
-      "news": "Thigh injury - Expected back 30 Dec",
+      "news": "Thigh injury - Expected back 2 Jan",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -2836,9 +2836,9 @@
       "xg": 0.14,
       "yellows": 0,
       "threat": 30,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "i",
+      "chance": 0,
+      "news": "Unspecified injury - Unknown return date",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -7157,8 +7157,8 @@
       "yellows": 3,
       "threat": 122,
       "status": "d",
-      "chance": 25,
-      "news": "Knee injury - 25% chance of playing",
+      "chance": 50,
+      "news": "Knee injury - 50% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -9364,9 +9364,9 @@
       "xg": 1.1,
       "yellows": 2,
       "threat": 138,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Knee injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -9684,9 +9684,9 @@
       "xg": 0,
       "yellows": 0,
       "threat": 2,
-      "status": "d",
-      "chance": 75,
-      "news": "Muscular injury - 75% chance of playing",
+      "status": "a",
+      "chance": 100,
+      "news": "",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -9780,9 +9780,9 @@
       "xg": 0.61,
       "yellows": 1,
       "threat": 74,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "d",
+      "chance": 75,
+      "news": "Knee injury - 75% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -9972,9 +9972,9 @@
       "xg": 0,
       "yellows": 0,
       "threat": 0,
-      "status": "a",
-      "chance": 100,
-      "news": "",
+      "status": "i",
+      "chance": 0,
+      "news": "Knee injury - Expected back 3 Jan",
       "sotPer90": null,
       "shotsPer90": null
     },
@@ -10837,8 +10837,8 @@
       "yellows": 1,
       "threat": 30,
       "status": "d",
-      "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "chance": 50,
+      "news": "Unspecified injury - 50% chance of playing",
       "sotPer90": null,
       "shotsPer90": null
     },
